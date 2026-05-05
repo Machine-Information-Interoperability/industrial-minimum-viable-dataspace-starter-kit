@@ -21,11 +21,11 @@ dependencies {
     runtimeOnly("org.eclipse.edc:jetty-core:0.9.0")
 
     // Jetty Server
-    implementation("org.eclipse.jetty:jetty-server:12.0.7")
+    implementation("org.eclipse.jetty:jetty-server:12.1.8")
 
     // WebSocket - Jetty WebSocket API
-    implementation("org.eclipse.jetty.websocket:jetty-websocket-jetty-api:12.0.7")
-    implementation("org.eclipse.jetty.websocket:jetty-websocket-jetty-server:12.0.7")
+    implementation("org.eclipse.jetty.websocket:jetty-websocket-jetty-api:12.1.8")
+    implementation("org.eclipse.jetty.websocket:jetty-websocket-jetty-server:12.1.8")
 
     // JSON processing
     implementation(libs.jackson.datatype.jakarta.jsonp)
