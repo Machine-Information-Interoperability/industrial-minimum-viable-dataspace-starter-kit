@@ -1,5 +1,17 @@
 # Industrial Connector – OPC UA / MQTT Data Sharing over Eclipse Dataspace Components (EDC)
 
+> **New here?** Start with the **[Getting Started Guide](GETTING_STARTED.md)** — it walks you through installing prerequisites, cloning all repositories, and running the full dataspace from zero.
+
+## Related Repositories
+
+| Repository | Purpose |
+|---|---|
+| **This repo** – industrial-minimum-viable-dataspace-starter-kit | Core EDC connectors and Industrial Connector extensions |
+| **[industrial-edc-wss-client](https://github.com/Machine-Information-Interoperability/industrial-edc-wss-client)** | Edge/plant-side WebSocket client for firewall-traversal mode |
+| **[industrial-edc-lightweight-pki-tool](https://github.com/Machine-Information-Interoperability/industrial-edc-lightweight-pki-tool)** | Local PKI service for TLS / certificate-based MQTT authentication |
+
+---
+
 ## Overview
 
 This project extends the [Minimum Viable Dataspace (MVD)](https://github.com/eclipse-edc/MinimumViableDataspace) with an **Industrial Connector** that enables secure, policy-governed data sharing from OPC UA machinery through an MQTT broker. It is designed to integrate industrial shop-floor data into a dataspace without exposing raw OPC UA endpoints to external parties.
@@ -162,9 +174,12 @@ The key flags you can toggle in either file are:
 
 ### Prerequisites
 
-- JDK 17+
-- Docker (for dependency containers)
-- `newman` CLI (`npm install -g newman`) for data seeding
+> See the **[Getting Started Guide → Prerequisites](GETTING_STARTED.md#2-prerequisites)** for step-by-step installation instructions on macOS, Linux, and Windows (WSL 2).
+
+- JDK 17+ (Eclipse Temurin recommended)
+- Docker Desktop / Docker Engine with Compose plugin
+- Node.js 18+ and `newman` CLI (`npm install -g newman`) for data seeding
+- `jq` and `curl`
 
 ### Step 1 – Start Infrastructure Dependencies
 
